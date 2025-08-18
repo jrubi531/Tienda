@@ -23,13 +23,11 @@ public class pannelBuscador extends JPanel {
         this.add(btnBuscar);
     }
 
-    // Método para obtener el texto del JTextField (Encapsulamiento)
+    // Método para obtener el texto del JTextField 
     public String getTextoBusqueda() {
         return txtBuscar.getText();
     }
 
-    // Permitir que la vista agregue un ActionListener al botón
-    public void setActionBuscar(ActionListener listener) {
-        btnBuscar.addActionListener(listener);
-    }
+    
+    
 }

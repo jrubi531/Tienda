@@ -27,12 +27,5 @@ public class MainViews extends JFrame {
         // Panel productos al centro (ocupando el resto del espacio)
         this.add(panelProductos, BorderLayout.CENTER);
 
-        // Acción del botón buscar
-        panelBuscador.setActionBuscar((ActionEvent e) -> {
-            String url = "https://fakestoreapi.com/products"; // API Fake Store
-            String resultados = TiendaFecher.obtenerProductos(url);
-            System.out.println("Resultados API: \n" + resultados); // Consola
-            panelProductos.mostrarProductos(resultados); // Mostrar en JTextArea
-        });
     }
 }
